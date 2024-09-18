@@ -1,4 +1,3 @@
-# Updating the Controller
 This page covers how to flash the controller with the latest firmware. There is nothing here you can really break so if something goes wrong remain calm :)
 
 1. From the [releases](https://github.com/CraCaNN/AR2M/releases) page, find the latest release. Under assets click on AR2M_vX.X.X.uf2\
