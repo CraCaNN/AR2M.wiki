@@ -1,6 +1,5 @@
-# LED Colour Guide
 This is a guide to what different colours mean on the controller.\
- There are normal state LEDs that you should expect using the controller normally.\
+There are normal state LEDs that you should expect using the controller normally.\
 There are also special states where the controller is usually not running, most likely because of firmware flashing
 
 ## Normal States
