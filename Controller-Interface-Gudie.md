@@ -8,7 +8,8 @@ When the controller isn't doing anything the display will look like this:\
 `Main Menu ---------■` opens the main menu. Gives access to controller behaviour such as, MIDI CCs, pad behaviour etc...\
 `Change Key: C  ----■` Shows the current key, pressing button 3 opens menu to change the key\
 If the control is untouched for long enough, it will blank the screen but is still ready to use
----
+
+
 ## Change Octave
 Shifts the scale up or down by octaves (Default:0, Min:-3, Max:+3)
 `  Oct:  | Exit --->■` Return to Idle screen\
@@ -19,7 +20,7 @@ Shifts the scale up or down by octaves (Default:0, Min:-3, Max:+3)
 `  Key:  | Exit --->■` Return to previous menu\
 `        | Inc ---->■` Increase key by a semitone\
 `   C    | Dec ---->■` Decrease key by a semitone\
----
+
 # Main Menu
 The Main menu has a list selection use the top and bottom buttons to scroll to the option you wish to enter, then press the middle button to enter the selected middle option
 
