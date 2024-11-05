@@ -25,9 +25,9 @@ Shifts the scale up or down by octaves (Default:0, Min:-3, Max:+3)
 The Main menu has a list selection use the top and bottom buttons to scroll to the option you wish to enter, then press the middle button to enter the selected middle option
 
 The main menu once opened will look like this:\
-`In Note PB         ■` Scroll up\
-**`Exit Menu          ■`** Selects the current option\
-`Poly Settings      ■` Scroll down
+`In Note PB         ↑` Scroll up\
+**`Exit Menu          ←`** Selects the current option\
+`Poly Settings      ↓` Scroll down
 
 ## Poly Settings
 Essentially a fake chord system to allow the controller to play chords with one note input\
