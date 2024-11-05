@@ -12,14 +12,14 @@ If the control is untouched for long enough, it will blank the screen but is sti
 
 ## Change Octave
 Shifts the scale up or down by octaves (Default:0, Min:-3, Max:+3)
-`  Oct:  | Exit --->■` Return to Idle screen\
-`        | Inc ---->■` Increase octave by 1\
-`   +0   | Dec ---->■` Decrease octave by 1
+`  Oct:  | Exit ----■` Return to Idle screen\
+`        | Inc -----■` Increase octave by 1\
+`   +0   | Dec -----■` Decrease octave by 1
 
 ## Change Key
-`  Key:  | Exit --->■` Return to previous menu\
-`        | Inc ---->■` Increase key by a semitone\
-`   C    | Dec ---->■` Decrease key by a semitone\
+`  Key:  | Exit ----■` Return to previous menu\
+`        | Inc -----■` Increase key by a semitone\
+`   C    | Dec -----■` Decrease key by a semitone\
 
 # Main Menu
 The Main menu has a list selection use the top and bottom buttons to scroll to the option you wish to enter, then press the middle button to enter the selected middle option
@@ -31,19 +31,19 @@ The main menu once opened will look like this:\
 
 ## Poly Settings
 Essentially a fake chord system to allow the controller to play chords with one note input\
-`Exit ------------->■` will return the controller to its idle state\
-`Poly Count (1) --->■` allow you to set the number of extra notes sent\
-`Poly Type -------->■` allow you to set the type of chord sent
+`Exit --------------■` will return the controller to its idle state\
+`Poly Count (1) ----■` allow you to set the number of extra notes sent\
+`Poly Type ---------■` allow you to set the type of chord sent
 
 ### Poly Count
-`Exit ------------->■` will return to Poly settings\
-`Current      Inc ->■` increase the number of notes sent (minimum: 1)\
-`Mode:        Dec ->■` decrease the number of notes sent (Maximum: 4)
+`Exit --------------■` will return to Poly settings\
+`Current      Inc --■` increase the number of notes sent (minimum: 1)\
+`Mode:        Dec --■` decrease the number of notes sent (Maximum: 4)
 
 ### Poly Type
-`Exit ------------->■` will return to Poly settings\
-`Major Chords ----->■` Select from a list of major chords\
-`Minor Chords ----->■` Select from a list of minor chords
+`Exit --------------■` will return to Poly settings\
+`Major Chords ------■` Select from a list of major chords\
+`Minor Chords ------■` Select from a list of minor chords
 
 ---
 
