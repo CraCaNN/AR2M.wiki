@@ -1,5 +1,7 @@
 **As this is under active development there may be times where this page isn't up to date with the latest release**\
-**If the latest release is a pre-release, this page will not be updated to reflect this**
+**If the latest release is a pre-release, this page will not be updated to reflect this**\
+_Currently updated to represent v2.5.0, is mostly accurate with v2.4.4 as well_
+
 # Active Display
 When any part of the instrument is used, the display will look something like this:
 ![Quantonium Head](https://github.com/CraCaNN/AR2M/blob/main/media/quantonium%20screen.jpg)
