@@ -1,3 +1,4 @@
+# NOW OUT OF DATE AS OF v2.5.0 OR LATER!
 For people who want to modify the code and upload this to the controller.\
 **No support will be provided for any modified code, even if the modifications are within the settings list of variables**\
 **If you encounter any issues only submit this issue if it occurs in the provided pre-compiled .uf2 file**\
